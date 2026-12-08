@@ -17,7 +17,7 @@ Poprawka WNF-01: Zmieniono treść wymagania na „System powinien przetwarzać 
 Rozdzielenie WF-03 na WF-03 i WF-04: Wyodrębniono osobne wymaganie dotyczące samego treningu modelu (`WF-03`) oraz osobne dla generowania predykcji i prawdopodobieństw (`WF-04`). Zaktualizowano również numerację kolejnych wymagań (`WF-05` do `WF-07`), kryteria akceptacji oraz macierz śledzenia wymagań.
 Rozszerzenie WF-02: Dopisano wymóg stosowania parametru `drop='first'` przy kodowaniu zmiennych binarnych, co eliminuje sztuczne zawyżanie wskaźnika Share of Drifted Columns podczas monitoringu dryfu.
 
-## 4. Podsumowanie zawartości folderu `lab-08`
+4. Podsumowanie zawartości folderu `lab-08`
 W ramach laboratorium w repozytorium umieszczono komplet dokumentacji:
 `lab-08/srs.md` – finalna specyfikacja wymagań zawierająca cel, opis ogólny, wymagania funkcjonalne i niefunkcjonalne, kryteria akceptacji (sekcja 3.1), macierz śledzenia wymagań (sekcja 3.2) oraz opis środowiska analitycznego (sekcja 5).
 `lab-08/sprawozdanie.md` – niniejsze podsumowanie procesu recenzji i wprowadzonych zmian.
